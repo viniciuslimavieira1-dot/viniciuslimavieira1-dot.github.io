@@ -13,6 +13,8 @@ body{
     line-height: 1.6;
 }
 
+
+
 h1, h2, h3{
     color: darkgoldenrod;
 }
@@ -44,6 +46,15 @@ a{
 .cabecalho{
     background-color: darkblue;
     color: white;
+    
+}
+
+.cabecalho img{
+   position: absolute;
+    top: 20px;  
+    right: 40px; 
+    width: 210px;
+    border-radius: 50%;
 }
 
 .etiqueta{
